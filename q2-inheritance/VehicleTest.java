@@ -1,3 +1,7 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 2
+
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = {

@@ -1,3 +1,7 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 3
+
 public class CommissionEmployee extends Employee {
     private double totalSales;
     private double commissionRate;

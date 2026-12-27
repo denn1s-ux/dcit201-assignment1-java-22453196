@@ -1,9 +1,13 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 3
+
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
             new Employee("Ama Mensah", "ST001", 5000),
-            new HourlyEmployee("Asantewaa Agley", "ST002", 30, 170),
-            new CommissionEmployee("NanaYaa Amoakowaa", "ST003", 2000, 15000, 0.05),
+            new HourlyEmployee("Asantewaa Agbley", "ST002", 30, 170),
+            new CommissionEmployee("Stephanie Abrokwah", "ST003", 2000, 15000, 0.05),
             new Intern("Ella Asare", "ST004")
         };
 

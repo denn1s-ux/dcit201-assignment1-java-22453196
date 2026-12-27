@@ -1,3 +1,7 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 1
+
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;

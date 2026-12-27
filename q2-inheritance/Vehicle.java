@@ -1,12 +1,16 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 2
+
 public class Vehicle {
     private final String registrationNumber;
-    private final int size;
+    private final int capacity;
     protected double baseFare;
     public static final double RATE_PER_KM = 1.50;
 
-    public Vehicle(String registrationNumber, int size, double baseFare) {
+    public Vehicle(String registrationNumber, int capacity, double baseFare) {
         this.registrationNumber = registrationNumber;
-        this.size = size;
+        this.capacity = capacity;
         this.baseFare = baseFare;
     }
 
@@ -14,8 +18,8 @@ public class Vehicle {
         return registrationNumber;
     }
 
-    public int getSize() {
-        return size;
+    public int getCapacity() {
+        return capacity;
     }
 
     public double calculateFare(double km) {
@@ -23,6 +27,6 @@ public class Vehicle {
     }
 
     public String getDetails() {
-        return "Reg: " + registrationNumber + " | Capacity: " + size;
+        return "Reg: " + registrationNumber + " | Capacity: " + capacity;
     }
 }

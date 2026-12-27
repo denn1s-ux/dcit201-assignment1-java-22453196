@@ -1,9 +1,13 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 2
+
 public class VipBus extends IntercityBus {
     private boolean hasWifi;
 
-    public VipBus(String registrationNumber, int size, double baseFare,
+    public VipBus(String registrationNumber, int capacity, double baseFare,
                   String company, boolean hasWifi) {
-        super(registrationNumber, size, baseFare, company);
+        super(registrationNumber, capacity, baseFare, company);
         this.hasWifi = hasWifi;
     }
 

@@ -1,3 +1,7 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 3
+
 public class Employee {
     private String name;
     private String staffId;

@@ -1,3 +1,7 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 3
+
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;

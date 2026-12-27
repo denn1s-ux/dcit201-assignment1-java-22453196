@@ -1,7 +1,11 @@
+// Name: Agbley Dennis Kwaku
+// Student ID: 22453196
+// Question 2
+
 public class Trotro extends Vehicle {
     private String direction;
 
-    public Trotro(String registrationNumber, int size, double baseFare, String direction) {
+    public Trotro(String registrationNumber, int capacity, double baseFare, String direction) {
         super(registrationNumber, capacity, baseFare);
         this.direction = direction;
     }
